@@ -1,0 +1,341 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+}
+
+/* HEADER */
+.header {
+  padding: 30px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 30px;
+}
+
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #555;
+}
+
+.nav .active {
+  color: #5a67ff;
+  font-weight: bold;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.orange { background: #ff7a45; color: #fff; }
+.purple { background: #5a67ff; color: #fff; }
+
+/* HERO */
+.hero {
+  padding: 80px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text h1 {
+  font-size: 56px;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  margin: 25px 0;
+  color: #666;
+  max-width: 450px;
+}
+
+.hero-img img {
+  width: 450px;
+}
+
+/* BRANDS */
+.brands {
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  opacity: 0.6;
+}
+
+/* INFO SECTIONS */
+.info {
+  padding: 100px;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.info.reverse {
+  flex-direction: row-reverse;
+}
+
+.info img {
+  width: 300px;
+}
+
+.info h2 {
+  font-size: 36px;
+}
+
+.info p {
+  margin: 20px 0;
+  color: #666;
+}
+
+.info a {
+  color: #5a67ff;
+  text-decoration: none;
+}
+
+/* FEATURES */
+.features {
+  padding: 80px 100px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.feature {
+  text-align: center;
+  max-width: 250px;
+}
+
+.feature img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+/* PRICING */
+.pricing {
+  padding: 100px;
+  text-align: center;
+}
+
+.cards {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  padding: 40px;
+  width: 260px;
+  border-radius: 15px;
+  background: #f9f9f9;
+}
+
+.card.active {
+  background: #ff7a45;
+  color: #fff;
+}
+
+.card h1 span {
+  font-size: 16px;
+}
+
+.light {
+  background: #5a67ff;
+  color: #fff;
+}
+
+.dark {
+  background: #111;
+  color: #fff;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* ====== 1024px ====== */
+@media (max-width: 1024px) {
+
+  .header {
+    padding: 25px 50px;
+  }
+
+  .hero {
+    padding: 60px 50px;
+    gap: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 46px;
+  }
+
+  .hero-img img {
+    width: 380px;
+  }
+
+  .info {
+    padding: 80px 50px;
+    gap: 50px;
+  }
+
+  .features {
+    padding: 60px 50px;
+    gap: 30px;
+  }
+
+  .pricing {
+    padding: 80px 50px;
+  }
+}
+
+/* ====== 768px (TABLET) ====== */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .header {
+    padding: 20px 30px;
+  }
+
+  .nav {
+    display: none; /* keyin hamburger qo‘shsa bo‘ladi */
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .hero-text p {
+    margin: 20px auto;
+  }
+
+  .hero-img img {
+    width: 320px;
+    margin-top: 30px;
+  }
+
+  /* BRANDS */
+  .brands {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  /* INFO */
+  .info,
+  .info.reverse {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .info img {
+    width: 260px;
+  }
+
+  /* FEATURES */
+  .features {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  /* PRICING */
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* ====== 576px (MOBILE) ====== */
+@media (max-width: 576px) {
+
+  .header {
+    padding: 15px 20px;
+  }
+
+  .logo span {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .hero-img img {
+    width: 260px;
+  }
+
+  /* INFO */
+  .info h2 {
+    font-size: 28px;
+  }
+
+  .info p {
+    font-size: 14px;
+  }
+
+  /* FEATURES */
+  .feature h3 {
+    font-size: 18px;
+  }
+
+  .feature p {
+    font-size: 14px;
+  }
+
+  /* PRICING */
+  .pricing h2 {
+    font-size: 28px;
+  }
+
+  .card {
+    padding: 30px 20px;
+  }
+
+  .card h1 {
+    font-size: 32px;
+  }
+}
